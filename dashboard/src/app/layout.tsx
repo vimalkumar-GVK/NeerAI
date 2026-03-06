@@ -1,5 +1,6 @@
 import '@/app/globals.css';
 import Sidebar from '@/components/Sidebar';
+import '@/firebase';
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
