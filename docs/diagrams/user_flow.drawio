@@ -1,0 +1,145 @@
+<mxfile host="65bd71144e">
+    <diagram id="user-flow" name="User Flow Diagram">
+        <mxGraphModel dx="1680" dy="1025" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="&lt;b&gt;NeerAI — User Flow Diagram&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=18;fontColor=#0D47A1;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="10" width="500" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="login" value="&lt;b style=&quot;font-size:14px&quot;&gt;🔐 Login / Register&lt;/b&gt;&lt;br&gt;Email + Password + JWT" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#37474F;strokeColor=#263238;fontColor=#FFFFFF;arcSize=20;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="55" width="250" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="branch" value="&lt;b&gt;ROLE CHECK&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#546E7A;fontColor=#37474F;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="450" y="125" width="130" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_lb" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#37474F;strokeWidth=2;" parent="1" source="login" target="branch" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin_hdr" value="👔 ADMIN" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=13;fontColor=#0D47A1;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="175" width="100" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin1" value="&lt;b&gt;City-wide&lt;br&gt;Dashboard&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;All zones overview&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="200" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin2" value="&lt;b&gt;GIS Map&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;Pipe network overlay&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="280" width="120" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin3" value="&lt;b&gt;Analytics&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;NRW / Energy / SDG&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="355" width="120" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin4" value="&lt;b&gt;ML Models&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;LSTM/GNN status&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="430" width="120" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="admin5" value="&lt;b&gt;Users &amp;&lt;br&gt;Settings&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;RBAC management&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="40" y="505" width="120" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_ba" value="admin" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=2;fontColor=#1565C0;fontStyle=1;" parent="1" source="branch" target="admin1" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aa12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1;" parent="1" source="admin1" target="admin2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aa23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1;" parent="1" source="admin2" target="admin3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aa34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1;" parent="1" source="admin3" target="admin4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="aa45" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=1;" parent="1" source="admin4" target="admin5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="op_hdr" value="🔧 OPERATOR" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=13;fontColor=#2E7D32;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="435" y="175" width="130" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="op1" value="&lt;b&gt;Zone View&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;Assigned zone only&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="200" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="op2" value="&lt;b&gt;Real-Time&lt;br&gt;Sensors&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;Live WebSocket data&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="275" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="op3" value="&lt;b&gt;Alert Center&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;Acknowledge / Resolve&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="350" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="op4" value="&lt;b&gt;Maintenance&lt;br&gt;Orders&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;AI-generated tasks&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="425" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="op5" value="&lt;b&gt;NeerLLM Chat&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&quot;Why is pressure&lt;br&gt;dropping?&quot;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="430" y="500" width="140" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_bo" value="operator" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=2;fontColor=#2E7D32;fontStyle=1;" parent="1" source="branch" target="op1" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ao12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1;" parent="1" source="op1" target="op2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ao23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1;" parent="1" source="op2" target="op3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ao34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1;" parent="1" source="op3" target="op4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ao45" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2E7D32;strokeWidth=1;" parent="1" source="op4" target="op5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="farm_hdr" value="🌾 FARMER" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=13;fontColor=#E65100;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="855" y="175" width="100" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="f1" value="&lt;b&gt;My Fields&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;Field map + crop info&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="200" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2" value="&lt;b&gt;Soil Moisture&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;Zone-wise readings&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="275" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="f3" value="&lt;b&gt;AI Irrigation&lt;br&gt;Schedule&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;PPO optimized&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="350" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="f4" value="&lt;b&gt;Weather&lt;br&gt;Forecast&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;72-hr prediction&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="425" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="f5" value="&lt;b&gt;Water Usage&lt;br&gt;History&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;Savings tracker&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="1" vertex="1">
+                    <mxGeometry x="830" y="500" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_bf" value="farmer" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=2;fontColor=#E65100;fontStyle=1;" parent="1" source="branch" target="f1" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="af12" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=1;" parent="1" source="f1" target="f2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="af23" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=1;" parent="1" source="f2" target="f3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="af34" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=1;" parent="1" source="f3" target="f4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="af45" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=1;" parent="1" source="f4" target="f5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="common" value="&lt;b style=&quot;font-size:13px&quot;&gt;COMMON FEATURES&lt;/b&gt;" style="swimlane;startSize=25;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontStyle=1;fontColor=#4A148C;rounded=1;arcSize=8;" parent="1" vertex="1">
+                    <mxGeometry x="240" y="620" width="680" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="c1" value="&lt;b&gt;WebSocket&lt;br&gt;Live Updates&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontColor=#4A148C;arcSize=15;" parent="common" vertex="1">
+                    <mxGeometry x="20" y="30" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="c2" value="&lt;b&gt;NeerLLM&lt;br&gt;AI Assistant&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontColor=#4A148C;arcSize=15;" parent="common" vertex="1">
+                    <mxGeometry x="160" y="30" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="c3" value="&lt;b&gt;Push / SMS&lt;br&gt;Notifications&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontColor=#4A148C;arcSize=15;" parent="common" vertex="1">
+                    <mxGeometry x="300" y="30" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="c4" value="&lt;b&gt;Alert History&lt;br&gt;&amp; Reports&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontColor=#4A148C;arcSize=15;" parent="common" vertex="1">
+                    <mxGeometry x="440" y="30" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="ac5" style="rounded=1;strokeColor=#6A1B9A;strokeWidth=1;dashed=1;" parent="1" source="admin5" target="common" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="oc5" style="rounded=1;strokeColor=#6A1B9A;strokeWidth=1;dashed=1;" parent="1" source="op5" target="common" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="fc5" style="rounded=1;strokeColor=#6A1B9A;strokeWidth=1;dashed=1;" parent="1" source="f5" target="common" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

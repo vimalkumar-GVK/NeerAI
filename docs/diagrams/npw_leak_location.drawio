@@ -1,0 +1,83 @@
+<mxfile host="65bd71144e">
+    <diagram id="npw-flow" name="NPW Leak Location Method">
+        <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+
+                <mxCell id="title" value="&lt;b&gt;NeerAI — NPW (Negative Pressure Wave) Leak Location Method&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=17;fontColor=#0D47A1;" parent="1" vertex="1">
+                    <mxGeometry x="150" y="10" width="800" height="35" as="geometry"/>
+                </mxCell>
+
+                <!-- Night Mode Banner -->
+                <mxCell id="night" value="🌙 &lt;b&gt;NIGHT SCAN MODE (2:00 AM - 4:00 AM)&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Zero usage → any flow = leak | Stable baseline → clean signal&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#37474F;strokeColor=#263238;fontColor=#FFFFFF;arcSize=8;shadow=1;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="50" width="600" height="45" as="geometry"/>
+                </mxCell>
+
+                <!-- Pipe Diagram -->
+                <mxCell id="pipe_bg" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#BDBDBD;dashed=1;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="115" width="880" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="pipe_label" value="&lt;b&gt;PIPE SEGMENT — 200m Steel/CI/PVC&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;fontSize=11;fontColor=#546E7A;fontStyle=1;" parent="1" vertex="1">
+                    <mxGeometry x="340" y="118" width="260" height="18" as="geometry"/>
+                </mxCell>
+
+                <!-- Sensor A -->
+                <mxCell id="sA" value="&lt;b style=&quot;font-size:13px&quot;&gt;SENSOR A&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;NeerAI Node&lt;br&gt;Pressure Transducer&lt;br&gt;1000 Hz sampling&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=12;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="148" width="140" height="75" as="geometry"/>
+                </mxCell>
+
+                <!-- Sensor B -->
+                <mxCell id="sB" value="&lt;b style=&quot;font-size:13px&quot;&gt;SENSOR B&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;NeerAI Node&lt;br&gt;Pressure Transducer&lt;br&gt;1000 Hz sampling&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=12;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="750" y="148" width="140" height="75" as="geometry"/>
+                </mxCell>
+
+                <!-- Pipe line visual -->
+                <mxCell id="pipe_line" value="" style="shape=mxgraph.arrows2.arrow;dx=0;dy=0;notch=0;rounded=0;fillColor=#CFD8DC;strokeColor=#78909C;" parent="1" vertex="1">
+                    <mxGeometry x="225" y="178" width="520" height="15" as="geometry"/>
+                </mxCell>
+
+                <!-- Leak point -->
+                <mxCell id="leak" value="💧&lt;br&gt;&lt;b style=&quot;color:#C62828&quot;&gt;LEAK&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="140" width="55" height="40" as="geometry"/>
+                </mxCell>
+
+                <!-- Distance markers -->
+                <mxCell id="dA" value="&lt;b style=&quot;color:#1565C0&quot;&gt;←— 70m —→&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="230" y="195" width="150" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="dB" value="&lt;b style=&quot;color:#E65100&quot;&gt;←— 130m —→&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="440" y="195" width="280" height="20" as="geometry"/>
+                </mxCell>
+
+                <!-- Wave propagation arrows -->
+                <mxCell id="wave_a" value="NPW →" style="text;html=1;strokeColor=none;fillColor=none;fontSize=10;fontColor=#C62828;fontStyle=3;" parent="1" vertex="1">
+                    <mxGeometry x="290" y="165" width="55" height="15" as="geometry"/>
+                </mxCell>
+                <mxCell id="wave_b" value="← NPW" style="text;html=1;strokeColor=none;fillColor=none;fontSize=10;fontColor=#C62828;fontStyle=3;" parent="1" vertex="1">
+                    <mxGeometry x="470" y="165" width="55" height="15" as="geometry"/>
+                </mxCell>
+
+                <!-- Math Box -->
+                <mxCell id="math_box" value="&lt;b style=&quot;font-size:13px&quot;&gt;📐 CALCULATION&lt;/b&gt;&lt;hr&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Wave speed (V):&lt;br&gt;• Steel = 1200 m/s&lt;br&gt;• CI = 1100 m/s&lt;br&gt;• PVC = 400 m/s&lt;br&gt;• HDPE = 350 m/s&lt;br&gt;&lt;br&gt;t_A = 70 / 1200 = 58.3 ms&lt;br&gt;t_B = 130 / 1200 = 108.3 ms&lt;br&gt;&lt;b&gt;Δt = 50 ms&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b style=&quot;font-size:12px;color:#0D47A1&quot;&gt;Distance = (D - V × Δt) / 2&lt;/b&gt;&lt;br&gt;= (200 - 1200 × 0.05) / 2&lt;br&gt;&lt;b style=&quot;color:#2E7D32&quot;&gt;= 70m from Sensor A ✅&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=10;shadow=1;align=left;spacingLeft=12;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="270" width="250" height="280" as="geometry"/>
+                </mxCell>
+
+                <!-- Required Hardware -->
+                <mxCell id="hw_box" value="&lt;b style=&quot;font-size:13px&quot;&gt;🔧 HARDWARE NEEDED&lt;/b&gt;&lt;hr&gt;&lt;font style=&quot;font-size:10px&quot;&gt;&lt;b&gt;HK1100C Pressure Transducer&lt;/b&gt;&lt;br&gt;• Response: &lt;1ms ✅&lt;br&gt;• Range: 0–1.2 MPa&lt;br&gt;• Output: 0.5–4.5V analog&lt;br&gt;• Cost: ₹400&lt;br&gt;• Connect: ESP32 GPIO 36&lt;br&gt;&lt;br&gt;&lt;b&gt;OR: MPU6050 Accelerometer&lt;/b&gt;&lt;br&gt;• Vibration sensing&lt;br&gt;• I2C (existing bus)&lt;br&gt;• Cost: ₹120&lt;br&gt;&lt;br&gt;&lt;b&gt;ADS1115 ADC: 860 SPS&lt;/b&gt;&lt;br&gt;Already in NeerAI node ✅&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontColor=#BF360C;arcSize=10;shadow=1;align=left;spacingLeft=12;" parent="1" vertex="1">
+                    <mxGeometry x="370" y="270" width="230" height="280" as="geometry"/>
+                </mxCell>
+
+                <!-- Accuracy Table -->
+                <mxCell id="acc_box" value="&lt;b style=&quot;font-size:13px&quot;&gt;🎯 ACCURACY BY SETTING&lt;/b&gt;&lt;hr&gt;&lt;font style=&quot;font-size:10px&quot;&gt;&lt;b&gt;IT Park (Steel, 500m)&lt;/b&gt;&lt;br&gt;→ ±5-10m accuracy&lt;br&gt;&lt;br&gt;&lt;b&gt;Apartment (PVC, 30m)&lt;/b&gt;&lt;br&gt;→ ±2-3m (which floor!)&lt;br&gt;&lt;br&gt;&lt;b&gt;Hostel (GI, 200m)&lt;/b&gt;&lt;br&gt;→ ±5-8m accuracy&lt;br&gt;&lt;br&gt;&lt;b&gt;Industry (Steel, 1km)&lt;/b&gt;&lt;br&gt;→ ±10-15m accuracy&lt;br&gt;&lt;br&gt;&lt;b style=&quot;color:#C62828&quot;&gt;ESP32 micros() = 1μs&lt;/b&gt;&lt;br&gt;Resolution: more than enough&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=10;shadow=1;align=left;spacingLeft=12;" parent="1" vertex="1">
+                    <mxGeometry x="660" y="270" width="230" height="280" as="geometry"/>
+                </mxCell>
+
+                <!-- Bottom summary -->
+                <mxCell id="summary" value="&lt;b style=&quot;font-size:13px;color:#0D47A1&quot;&gt;NeerAI Innovation: Night Scan + NPW + LSTM = ±5m leak pinpointing at ₹400/node upgrade cost&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="150" y="580" width="700" height="25" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

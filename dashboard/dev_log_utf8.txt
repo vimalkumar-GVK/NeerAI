@@ -1,0 +1,44 @@
+﻿bun : $ next dev
+At line:1 char:1
++ bun run dev > dev_log.txt 
+2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo          
+    : NotSpecified: ($ nex  
+  t dev:String) [], Remot   
+ eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+ΓÜá Warning: Next.js 
+inferred your workspace 
+root, but it may not be 
+correct.
+ We detected multiple 
+lockfiles and selected the 
+directory of 
+D:\AIWO\bun.lock as the 
+root directory.
+ To silence this warning, 
+set `turbopack.root` in 
+your Next.js config, or 
+consider removing one of 
+the lockfiles if it's not 
+needed.
+   See https://nextjs.org/do
+cs/app/api-reference/config/
+next-config-js/turbopack#roo
+t-directory for more 
+information.
+ Detected additional 
+lockfiles: 
+   * 
+D:\AIWO\dashboard\bun.lock
+
+Γû▓ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.222.109:3000
+
+Γ£ô Starting...
+Γ£ô Ready in 1260ms

@@ -1,0 +1,192 @@
+
+=== d:\AIWO\CheckPoint2.pptx ===
+--- Slide 1 ---
+KREATIVE GENESIS 2026
+TITLE PAGE
+PROBLEM STATEMENT TITLE
+
+DOMAIN NAME
+
+PROBLEM STATEMENT
+
+TEAM-ID
+
+TEAM NAME
+
+
+CP2
+--- Slide 2 ---
+
+
+PROBLEM STATEMENT
+Problem Overview
+Brief description of the problem being addressed
+Target users or beneficiaries
+
+CP2
+--- Slide 3 ---
+PROBLEM STATEMENT
+
+Solution Overview
+Short explanation of the proposed solution
+Key features or capabilities of the system
+
+CP2
+
+--- Slide 4 ---
+PROBLEM STATEMENT
+
+Prototype Overview
+Explanation of the current prototype
+What parts of the system have been implemented so far
+This may include:
+Application interface
+Hardware setup
+Circuit design
+System modules
+
+CP2
+
+--- Slide 5 ---
+PROBLEM STATEMENT
+
+Prototype Demonstration
+Show the current progress of the project.
+Examples:
+Screenshots of the application
+Images of hardware setup
+Circuit diagrams
+Working modules
+Interaction between components
+
+CP2
+
+--- Slide 6 ---
+
+
+PROBLEM STATEMENT
+System Workflow
+Explain the current working flow of the prototype.
+Example:
+ Input → Processing → Output
+
+CP2
+--- Slide 7 ---
+
+
+PROBLEM STATEMENT
+Progress So Far
+Briefly explain what has been completed since the first checkpoint.
+Examples:
+UI development
+Backend setup
+Hardware assembly
+Module integration
+CP2
+--- Slide 8 ---
+
+
+PROBLEM STATEMENT
+CP2
+Next Steps
+Explain what remains to be completed before the final checkpoint.
+Examples:
+Feature implementation
+Testing and optimization
+Integration improvements
+
+=== d:\AIWO\CheckPoint3.pptx ===
+--- Slide 1 ---
+KREATIVE GENESIS 2026
+TITLE PAGE
+PROBLEM STATEMENT TITLE
+
+DOMAIN NAME
+
+PROBLEM STATEMENT
+
+TEAM-ID
+
+TEAM NAME
+
+
+CP3
+--- Slide 2 ---
+
+
+PROBLEM STATEMENT
+Problem Overview
+Brief description of the problem being addressed
+Target users or beneficiaries
+
+CP3
+--- Slide 3 ---
+PROBLEM STATEMENT
+
+Solution Overview
+Short explanation of the proposed solution
+Key features or capabilities of the system
+
+
+CP3
+--- Slide 4 ---
+PROBLEM STATEMENT
+
+System Architecture (Final)
+Provide the final architecture of the system showing all components and how they interact.
+This may include:
+Application modules
+Hardware components
+External services
+Communication between system parts
+
+
+CP3
+--- Slide 5 ---
+PROBLEM STATEMENT
+
+Prototype Demonstration
+Show the current progress of the project.
+Examples:
+Screenshots of the application
+Images of hardware setup
+Circuit diagrams
+Working modules
+Interaction between components
+
+
+CP3
+--- Slide 6 ---
+
+
+PROBLEM STATEMENT
+System Workflow
+Explain the current working flow of the prototype.
+Example:
+ Input → Processing → Output
+
+CP3
+--- Slide 7 ---
+
+
+PROBLEM STATEMENT
+Progress So Far
+Briefly explain what has been completed since the first checkpoint.
+Examples:
+UI development
+Backend setup
+Hardware assembly
+Module integration
+CP3
+--- Slide 8 ---
+
+
+PROBLEM STATEMENT
+Key Achievements
+Highlight the main accomplishments of the project.
+Examples:
+Features implemented
+Successful integrations
+System capabilities
+
+CP3

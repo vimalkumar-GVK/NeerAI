@@ -1,0 +1,172 @@
+<mxfile host="65bd71144e">
+    <diagram id="sys-arch" name="System Architecture">
+        <mxGraphModel dx="1454" dy="879" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" value="&lt;b&gt;NeerAI — System Architecture&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=20;fontColor=#0D47A1;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="10" width="600" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="front_group" value="FRONTEND — Next.js 16 + Bun.js" style="swimlane;startSize=25;fillColor=#E3F2FD;strokeColor=#1565C0;fontStyle=1;fontSize=13;fontColor=#0D47A1;rounded=1;arcSize=8;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="60" width="1240" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="dash" value="&lt;b&gt;Real-Time&lt;br&gt;Dashboard&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Recharts&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="front_group" vertex="1">
+                    <mxGeometry x="30" y="35" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="gismap" value="&lt;b&gt;GIS Map&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Mapbox GL JS&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="front_group" vertex="1">
+                    <mxGeometry x="190" y="35" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="aichat" value="&lt;b&gt;NeerLLM&lt;br&gt;AI Chat&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Streaming SSE&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="front_group" vertex="1">
+                    <mxGeometry x="350" y="35" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="dtwin" value="&lt;b&gt;Digital Twin&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Three.js&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="front_group" vertex="1">
+                    <mxGeometry x="510" y="35" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="alerts_ui" value="&lt;b&gt;Alert Center&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Push + SMS&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="front_group" vertex="1">
+                    <mxGeometry x="670" y="35" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="irrigation_ui" value="&lt;b&gt;Irrigation&lt;br&gt;Scheduler&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;AI-Optimized&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="front_group" vertex="1">
+                    <mxGeometry x="830" y="35" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="reports_ui" value="&lt;b&gt;Reports &amp;&lt;br&gt;Analytics&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;SDG + Compliance&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1565C0;fontColor=#0D47A1;arcSize=15;" parent="front_group" vertex="1">
+                    <mxGeometry x="990" y="35" width="130" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_fb" value="WebSocket + REST API" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#1565C0;strokeWidth=2;fontColor=#1565C0;fontSize=11;fontStyle=1;" parent="1" source="front_group" target="back_group" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="back_group" value="BACKEND — Elysia.js on Bun.js" style="swimlane;startSize=25;fillColor=#E8F5E9;strokeColor=#2E7D32;fontStyle=1;fontSize=13;fontColor=#1B5E20;rounded=1;arcSize=8;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="200" width="1000" height="95" as="geometry"/>
+                </mxCell>
+                <mxCell id="restapi" value="&lt;b&gt;REST API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;/api/sensors&lt;br&gt;/api/alerts&lt;br&gt;/api/zones&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="back_group" vertex="1">
+                    <mxGeometry x="30" y="30" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="ws_server" value="&lt;b&gt;WebSocket&lt;br&gt;Server&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Real-time Push&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="back_group" vertex="1">
+                    <mxGeometry x="210" y="30" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="auth" value="&lt;b&gt;Auth / RBAC&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;JWT + Roles&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="back_group" vertex="1">
+                    <mxGeometry x="390" y="30" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="llm_api" value="&lt;b&gt;NeerLLM API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;→ Ollama&lt;br&gt;Streaming + Context&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="back_group" vertex="1">
+                    <mxGeometry x="570" y="30" width="160" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="sched_api" value="&lt;b&gt;Scheduler&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Cron + Irrigation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#2E7D32;fontColor=#1B5E20;arcSize=15;" parent="back_group" vertex="1">
+                    <mxGeometry x="770" y="30" width="140" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="ai_group" value="AI / ML MODELS — PyTorch" style="swimlane;startSize=25;fillColor=#FFF3E0;strokeColor=#E65100;fontStyle=1;fontSize=13;fontColor=#BF360C;rounded=1;arcSize=8;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="340" width="600" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="lstm" value="&lt;b&gt;LSTM&lt;/b&gt;&lt;br&gt;Leak Detection&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;98.7% precision&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="ai_group" vertex="1">
+                    <mxGeometry x="15" y="35" width="110" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="gnn" value="&lt;b&gt;GNN&lt;/b&gt;&lt;br&gt;Pipe Topology&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;PyG Graph&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="ai_group" vertex="1">
+                    <mxGeometry x="140" y="35" width="100" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="tft" value="&lt;b&gt;TFT&lt;/b&gt;&lt;br&gt;Demand Forecast&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;72-hr horizon&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="ai_group" vertex="1">
+                    <mxGeometry x="255" y="35" width="110" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="ppo" value="&lt;b&gt;PPO&lt;/b&gt;&lt;br&gt;Irrigation RL&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;35-55% savings&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="ai_group" vertex="1">
+                    <mxGeometry x="380" y="35" width="100" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="constit" value="&lt;b&gt;Constitutional&lt;br&gt;AI&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;Safety Layer&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#E65100;fontColor=#BF360C;arcSize=15;" parent="ai_group" vertex="1">
+                    <mxGeometry x="495" y="35" width="90" height="55" as="geometry"/>
+                </mxCell>
+                <mxCell id="neerllm_box" value="&lt;b&gt;Neer AI&lt;br&gt;&lt;/b&gt;NeerLLM&amp;nbsp; + LoRA&lt;br&gt;Water Domain LLM&lt;font style=&quot;font-size:10px&quot;&gt;&lt;br&gt;~150ms inference&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF8A65;strokeColor=#BF360C;fontColor=#FFFFFF;fontStyle=1;arcSize=15;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="730" y="355" width="180" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="data_group" value="DATA LAYER" style="swimlane;startSize=25;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontStyle=1;fontSize=13;fontColor=#4A148C;rounded=1;arcSize=8;" parent="1" vertex="1">
+                    <mxGeometry x="960" y="340" width="360" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="tsdb" value="&lt;b&gt;TimescaleDB&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;11 Tables&lt;br&gt;Hypertables&lt;br&gt;Compression&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontColor=#4A148C;" parent="data_group" vertex="1">
+                    <mxGeometry x="30" y="30" width="120" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="redis" value="&lt;b&gt;Redis&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Cache&lt;br&gt;Pub/Sub&lt;br&gt;Real-time State&lt;/font&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=8;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontColor=#4A148C;" parent="data_group" vertex="1">
+                    <mxGeometry x="200" y="30" width="120" height="85" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_bai" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#E65100;strokeWidth=2;" parent="1" source="back_group" target="ai_group" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_bllm" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#BF360C;strokeWidth=2;" parent="1" source="back_group" target="neerllm_box" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_bdata" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#6A1B9A;strokeWidth=2;" parent="1" source="back_group" target="data_group" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="kafka_box" value="&lt;b&gt;Apache Kafka&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Topics: sensor.raw | alerts.new | quality.samples | weather.forecast | satellite.imagery&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFECB3;strokeColor=#FF8F00;fontColor=#E65100;fontStyle=0;arcSize=10;shadow=1;" parent="1" vertex="1">
+                    <mxGeometry x="280" y="520" width="840" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_aik" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#FF8F00;strokeWidth=2;" parent="1" source="kafka_box" target="ai_group" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_dk" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#FF8F00;strokeWidth=2;" parent="1" source="kafka_box" target="data_group" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="gw_group" value="IoT GATEWAY — Raspberry Pi 4" style="swimlane;startSize=25;fillColor=#E0F2F1;strokeColor=#00695C;fontStyle=1;fontSize=13;fontColor=#004D40;rounded=1;arcSize=8;" parent="1" vertex="1">
+                    <mxGeometry x="350" y="610" width="700" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="lora_rx" value="&lt;b&gt;LoRa RX&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;433 MHz&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#00695C;fontColor=#004D40;arcSize=15;" parent="gw_group" vertex="1">
+                    <mxGeometry x="20" y="30" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="mqtt_broker" value="&lt;b&gt;MQTT Broker&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Mosquitto&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#00695C;fontColor=#004D40;arcSize=15;" parent="gw_group" vertex="1">
+                    <mxGeometry x="160" y="30" width="120" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge_onnx" value="&lt;b&gt;Edge ONNX&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Pre-filter Anomalies&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#00695C;fontColor=#004D40;arcSize=15;" parent="gw_group" vertex="1">
+                    <mxGeometry x="320" y="30" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="bridge" value="&lt;b&gt;WiFi / 4G Bridge&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Cloud Uplink&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#00695C;fontColor=#004D40;arcSize=15;" parent="gw_group" vertex="1">
+                    <mxGeometry x="500" y="30" width="140" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_gk" value="MQTT / HTTPS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#00695C;strokeWidth=2;fontColor=#00695C;fontSize=11;fontStyle=1;" parent="1" source="gw_group" target="kafka_box" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="iot_group" value="FIELD SENSOR NODES — ESP32 + Edge ML" style="swimlane;startSize=25;fillColor=#ECEFF1;strokeColor=#37474F;fontStyle=1;fontSize=13;fontColor=#263238;rounded=1;arcSize=8;" parent="1" vertex="1">
+                    <mxGeometry x="200" y="740" width="1000" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="flow_s" value="&lt;b&gt;YF-S401&lt;/b&gt;&lt;br&gt;Water Flow" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#37474F;fontColor=#263238;arcSize=15;" parent="iot_group" vertex="1">
+                    <mxGeometry x="20" y="35" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="volt_s" value="&lt;b&gt;ZMPT101B&lt;/b&gt;&lt;br&gt;Voltage" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#37474F;fontColor=#263238;arcSize=15;" parent="iot_group" vertex="1">
+                    <mxGeometry x="140" y="35" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="curr_s" value="&lt;b&gt;ACS712&lt;/b&gt;&lt;br&gt;Current" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#37474F;fontColor=#263238;arcSize=15;" parent="iot_group" vertex="1">
+                    <mxGeometry x="260" y="35" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="temp_s" value="&lt;b&gt;MAX6675&lt;/b&gt;&lt;br&gt;Temperature" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#37474F;fontColor=#263238;arcSize=15;" parent="iot_group" vertex="1">
+                    <mxGeometry x="380" y="35" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="power_s" value="&lt;b&gt;INA219&lt;/b&gt;&lt;br&gt;Power Mon" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#37474F;fontColor=#263238;arcSize=15;" parent="iot_group" vertex="1">
+                    <mxGeometry x="500" y="35" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="adc_s" value="&lt;b&gt;ADS1115&lt;/b&gt;&lt;br&gt;16-bit ADC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#37474F;fontColor=#263238;arcSize=15;" parent="iot_group" vertex="1">
+                    <mxGeometry x="620" y="35" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="oled_s" value="&lt;b&gt;OLED&lt;/b&gt;&lt;br&gt;0.96&quot; Display" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#37474F;fontColor=#263238;arcSize=15;" parent="iot_group" vertex="1">
+                    <mxGeometry x="740" y="35" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="lora_s" value="&lt;b&gt;LoRa&lt;/b&gt;&lt;br&gt;SX1276" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CFD8DC;strokeColor=#37474F;fontColor=#263238;arcSize=15;" parent="iot_group" vertex="1">
+                    <mxGeometry x="860" y="35" width="100" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_sg" value="LoRa 433 MHz (10+ km)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#37474F;strokeWidth=2;fontColor=#37474F;fontSize=11;fontStyle=1;dashed=1;" parent="1" source="iot_group" target="gw_group" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="sat_box" value="&lt;b&gt;Google Earth&lt;br&gt;Engine&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;Satellite Data&lt;/font&gt;" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F9A825;fontColor=#E65100;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="510" width="140" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="weather_box" value="&lt;b&gt;Weather API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;72-hr Forecast&lt;/font&gt;" style="shape=cloud;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F9A825;fontColor=#E65100;fontSize=11;" parent="1" vertex="1">
+                    <mxGeometry x="20" y="610" width="140" height="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_sat" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#F9A825;strokeWidth=2;" parent="1" source="sat_box" target="kafka_box" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_weath" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#F9A825;strokeWidth=2;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;connectable=1;" parent="1" source="weather_box" target="kafka_box" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="210" y="650"/>
+                            <mxPoint x="210" y="580"/>
+                            <mxPoint x="700" y="580"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
